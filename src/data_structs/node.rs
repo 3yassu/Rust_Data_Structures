@@ -17,10 +17,10 @@ pub struct Node<T>{
 	next: OptionNode<T>,
 }
 
-type LinkedOption<T> = Option<NonNull<Node<T>>>;
+type PtrOption<T> = Option<NonNull<Node<T>>>;
 
-pub struct LinkedNode<T>{
+pub struct PtrNode<T>{
 	entry: T,
-	front: LinkedOption<T>,
-	back: LinkedOption<T>,
+	front: PtrOption<T>,
+	back: PtrOption<T>,
 }
